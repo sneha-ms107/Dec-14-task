@@ -1,0 +1,43 @@
+body {
+    background-color: #FFF8E7;
+    color:brown;
+    font-family: sans-serif;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.header {
+    background-color: #5D4037;
+    padding:10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color:red;
+}
+
+.content {
+    padding:10px;
+}
+
+.subheading {
+    color:black;
+    font-size:16px;
+}
+
+.contact {
+    padding:10px;
+    font-size:14px
+}

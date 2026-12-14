@@ -1,0 +1,18 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial;
+    text-align: center;
+    background-color: pink;
+}
+
+.game-card {
+    padding: 20px;
+    margin: 15px;
+    border: 2px solid gray;
+    border-radius: 10px;
+}
+
+.game-card:hover {
+    border-color: blue;
+    box-shadow: gray;
+}
